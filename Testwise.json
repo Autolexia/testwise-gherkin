@@ -1,0 +1,25 @@
+{
+  "environmentSettings" :{
+    "baseUrl" : "https://redacted.redacted.app",
+    "serviceUrl" : "https://redacted.redacted.app/redacted",
+    "metaEndpoint" : "iam"
+  },
+  "featureSettings" :{
+    "logger" : {
+      "logDir" : "logs",
+      "logLevel" : "info",
+      "applyLogLevelToConsoleOutput" : false,
+      "logByDay" : true,
+      "bufferSizeLimit" : -1
+    },
+    "InflightRequests" : {
+      "waitForRequestsToComplete" : true,
+      "waitTimeout" : 5000,
+      "continueOnError" : true,
+      "paths" : ["/stage", "/layout()", "/context()"]
+    },
+    "other" : {
+      "loginTimeout" : 30000
+    }
+  }
+}

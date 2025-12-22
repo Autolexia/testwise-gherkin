@@ -1,0 +1,28 @@
+{
+  "name": "testwise-gherkin",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Autolexia/testwise-gherkin#readme",
+  "bugs": {
+    "url": "https://github.com/Autolexia/testwise-gherkin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Autolexia/testwise-gherkin.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@thinkwise/testwise": "^0.1.97",
+    "playwright-bdd": "^8.4.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
